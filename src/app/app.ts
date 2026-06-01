@@ -1,11 +1,13 @@
-import { Component, signal } from '@angular/core';
+import { Component } from '@angular/core';
+import { Button } from "./components/button/button";
+import { Cards } from "./components/cards/cards";
+import { InputComponent } from './components/input/input';
+import { ReactiveFormsModule } from '@angular/forms';
 
 @Component({
   selector: 'app-root',
-  imports: [],
-  templateUrl: './app.html',
-  styleUrl: './app.css'
+  templateUrl: './app.html',   
+  styleUrl: './app.css',
+  imports: [Button, Cards,InputComponent,ReactiveFormsModule]      
 })
-export class App {
-  protected readonly title = signal('tailwind-practice');
-}
+export class App {}

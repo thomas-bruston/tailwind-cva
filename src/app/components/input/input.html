@@ -1,0 +1,16 @@
+<div class="flex flex-col gap-1">
+  <label class="text-sm font-medium text-gray-700">{{ label }}</label>
+    <input
+    [class]="classes"
+    [disabled]="disabled"
+    [placeholder]="placeholder"
+    [value]="value"
+    (input)="onInput($event)"
+    (blur)="onTouched()"
+  />
+
+  @if (state === 'error' && errorMessage) {
+    <p class="text-xs text-red-500">{{ errorMessage }}</p>
+  }
+
+</div>
